@@ -1,0 +1,6 @@
+{
+  "name": "Sonakshi & Aashish Wedding",
+  "description": "Sonakshi and Aashish invite you to their wedding on Saturday, 23rd January 2027 at Stardom Resort, Ajmer Road, Jaipur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
